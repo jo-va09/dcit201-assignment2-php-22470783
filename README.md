@@ -55,3 +55,29 @@ The existing CashPayment class.
 The existing BankTransfer class.
 The checkout() function.
 This demonstrates the flexibility and extensibility of polymorphism.
+
+q4-abstraction
+
+A. Why is export() final while formatHeader() and formatRow() are abstract?
+The export() method is declared final because the main exporting process should remain the same for all exporters.
+It ensures that every exporter follows the same steps:
+Generate the header.
+Generate the rows.
+Generate the footer.
+The formatHeader() and formatRow() methods are abstract because different exporters need different formatting.
+For example:
+CsvExporter separates values using commas.
+MarkdownExporter uses Markdown headings and tables.
+Therefore, the main exporting process remains unchanged, but the formatting can differ.
+
+B. Compare the roles of the interface, abstract class and trait.
+Feature Role in this assignment
+Interface Defines the methods every exporter must provide.
+Abstract class Provides the common exporting process and requires subclasses to implement formatting methods.
+Trait Provides reusable timestamp functionality through the stamp() method.
+
+C. Why can't ReportExporter be instantiated?
+ReportExporter is an abstract class.
+Abstract classes are designed to serve as parent classes for other classes.
+They can contain both completed methods and abstract methods.
+Since ReportExporter contains abstract formatting methods, PHP does not allow us to create an object directly from it.
