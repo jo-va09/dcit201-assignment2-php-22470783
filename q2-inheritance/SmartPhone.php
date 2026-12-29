@@ -23,3 +23,10 @@ class SmartPhone extends ElectronicItem
 
         $this->storageGB = $storageGB;
     }
+    // Add storage to electronic item summary
+    public function getSummary(): string
+    {
+        return parent::getSummary() .
+            " | Storage: " . $this->storageGB . "GB";
+    }
+}
