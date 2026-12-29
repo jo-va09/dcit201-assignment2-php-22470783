@@ -22,3 +22,19 @@ $food2 = new FoodItem(
     "FD-002",
     "2099-12-31"
 );
+// Create an electronic item
+$electronic = new ElectronicItem(
+    "Wireless Headphones",
+    250.00,
+    "EL-001",
+    12
+);
+
+// Create a smartphone
+$phone = new SmartPhone(
+    "Samsung Galaxy",
+    3500.00,
+    "SP-001",
+    24,
+    256
+);
