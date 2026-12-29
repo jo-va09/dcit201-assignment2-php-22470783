@@ -1,5 +1,6 @@
 # dcit201-assignment2-ph--22470783-
 // Name: Kingsley Bsaoah Sarpong | Student ID: 22470783
+
 Difference between private and readonly
 private means a property can only be accessed within the class where it is declared.
 readonly means a property can be initialized once and cannot be reassigned afterwards.
