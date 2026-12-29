@@ -23,3 +23,19 @@ class FoodItem extends Product
                 "Expiry date must use Y-m-d format."
             );
         }
+        $this->expiryDate = $expiryDate;
+    }
+
+    // Check whether food has expired
+    public function isExpired(string $today): bool
+    {
+        return $this->expiryDate < $today;
+    }
+
+    // Add expiry date to product summary
+    public function getSummary(): string
+    {
+        return parent::getSummary() .
+            " | Expiry Date: " . $this->expiryDate;
+    }
+}
