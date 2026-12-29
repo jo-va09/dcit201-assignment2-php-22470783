@@ -6,8 +6,6 @@ require_once "FoodItem.php";
 require_once "ElectronicItem.php";
 require_once "SmartPhone.php";
 
-echo "<pre>";
-
 // Create two food items
 $food1 = new FoodItem(
     "Jasmine Rice 5kg",
@@ -20,7 +18,7 @@ $food2 = new FoodItem(
     "Milo 500g",
     45.00,
     "FD-002",
-    "2099-12-31"
+    "2026-12-03"
 );
 // Create an electronic item
 $electronic = new ElectronicItem(
@@ -79,3 +77,19 @@ echo "Price after 10% discount: GHS " .
 
 echo "Updated Summary:\n";
 echo $phone->getSummary() . "\n";
+// Test inheritance
+echo "\nINHERITANCE TEST\n";
+
+echo "Is Smartphone a Product? ";
+
+var_dump($phone instanceof Product);
+
+echo "Is Smartphone an ElectronicItem? ";
+
+var_dump($phone instanceof ElectronicItem);
+
+echo "Parent class of Smartphone: ";
+echo get_parent_class($phone) . "\n";
+
+echo "Parent class of ElectronicItem: ";
+echo get_parent_class(ElectronicItem::class) . "\n";
