@@ -6,7 +6,7 @@ require_once "StudentRecord.php";
 try {
 
     // Create student record
-    $student = new StudentRecord("22470783", "Kingsley Basoah");
+    $student = new StudentRecord("22470783", "Kingsley Basoah Sarpong");
 echo "STUDENT ACADEMIC RECORD\n";
     echo "=======================\n";
 
