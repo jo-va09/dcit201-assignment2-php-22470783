@@ -17,3 +17,10 @@ class ElectronicItem extends Product
 
         $this->warrantyMonths = $warrantyMonths;
     }
+     // Add warranty to product summary
+    public function getSummary(): string
+    {
+        return parent::getSummary() .
+            " | Warranty: " . $this->warrantyMonths . " months";
+    }
+}
