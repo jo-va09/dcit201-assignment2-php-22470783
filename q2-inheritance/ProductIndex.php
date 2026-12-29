@@ -39,3 +39,4 @@ class FoodItem extends Product
             " | Expiry Date: " . $this->expiryDate;
     }
 }
+
