@@ -1,7 +1,4 @@
 <?php
-declare(strict_types=1);
-// Name: Kingsley Basoah Sarpong | Student ID: 22470783 | Question 4
-
 require_once "Exportable.php";
 require_once "Timestampable.php";
 
