@@ -1,4 +1,4 @@
-# dcit201-assignment2-ph--22470783-
+# dcit201-assignment2-php-22470783
 // Name: Kingsley Bsaoah Sarpong | Student ID: 22470783
 
 Difference between private and readonly
