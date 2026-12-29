@@ -38,3 +38,44 @@ $phone = new SmartPhone(
     24,
     256
 );
+// Print product summaries
+echo "CAMPUS SHOP PRODUCTS\n";
+echo "====================\n\n";
+
+echo "FOOD ITEMS\n";
+
+echo $food1->getSummary() . "\n";
+echo $food2->getSummary() . "\n";
+
+echo "\nELECTRONIC ITEM\n";
+
+echo $electronic->getSummary() . "\n";
+
+echo "\nSMARTPHONE\n";
+
+echo $phone->getSummary() . "\n";
+
+// Check expiry dates
+echo "\nEXPIRY CHECK\n";
+
+$today = date('Y-m-d');
+
+echo "Jasmine Rice expired: ";
+echo $food1->isExpired($today) ? "Yes" : "No";
+
+echo "\nMilo expired: ";
+echo $food2->isExpired($today) ? "Yes" : "No";
+
+// Apply discount to smartphone
+echo "\n\nSMARTPHONE DISCOUNT\n";
+
+echo "Original Price: GHS " .
+    number_format($phone->getPrice(), 2) . "\n";
+
+$phone->applyDiscount(10);
+
+echo "Price after 10% discount: GHS " .
+    number_format($phone->getPrice(), 2) . "\n";
+
+echo "Updated Summary:\n";
+echo $phone->getSummary() . "\n";
