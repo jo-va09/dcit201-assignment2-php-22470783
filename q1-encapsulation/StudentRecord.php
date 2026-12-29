@@ -1,5 +1,6 @@
 <?php
-
+declare(strict_types=1);
+// Name: Kingsley Bsaoah Sarpong | Student ID: 22470783 | Question 1
 class StudentRecord
 {
     // Private array for storing course scores
